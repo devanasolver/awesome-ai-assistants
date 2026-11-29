@@ -462,5 +462,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-16"
+  },
+  {
+    "repo": "molly554/whiteboard-ai-tutor",
+    "category": "eval",
+    "description": "Animated whiteboard lesson replay and a maintainer-published model benchmark; new lessons need model API keys, not a hosted live tutor.",
+    "license": "MIT",
+    "verified": "2026-11-29",
+    "last_commit": "2026-11-27"
   }
 ]
