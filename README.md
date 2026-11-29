@@ -133,6 +133,7 @@ Test and monitor assistants.
 - [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) ![stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=flat&label=%E2%98%85) - AI observability and evaluation. Source-available license. _(check repo)_
 - [confident-ai/deepeval](https://github.com/confident-ai/deepeval) ![stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=flat&label=%E2%98%85) - Evaluation framework for LLM apps. _(Apache-2.0)_
 - [langfuse/langfuse](https://github.com/langfuse/langfuse) ![stars](https://img.shields.io/github/stars/langfuse/langfuse?style=flat&label=%E2%98%85) - Open-source LLM engineering platform with tracing and evals. _(check repo)_
+- [molly554/whiteboard-ai-tutor](https://github.com/molly554/whiteboard-ai-tutor) ![stars](https://img.shields.io/github/stars/molly554/whiteboard-ai-tutor?style=flat&label=%E2%98%85) - Animated whiteboard lesson replay and a maintainer-published model benchmark; new lessons need model API keys, not a hosted live tutor. _(MIT)_
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) ![stars](https://img.shields.io/github/stars/promptfoo/promptfoo?style=flat&label=%E2%98%85) - Test prompts, agents and RAG, and red-team models. _(MIT)_
 - [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas) ![stars](https://img.shields.io/github/stars/vibrantlabsai/ragas?style=flat&label=%E2%98%85) - Toolkit to evaluate RAG pipelines. _(Apache-2.0)_
 
