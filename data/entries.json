@@ -462,5 +462,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-16"
+  },
+  {
+    "repo": "fendouai/ViralForge",
+    "category": "mcp",
+    "description": "Local short-video structure analysis and editable VFML project exports through CLI and MCP. (by the author)",
+    "license": "Apache-2.0",
+    "verified": "2026-12-02",
+    "last_commit": "2026-12-01"
   }
 ]
