@@ -74,6 +74,7 @@ Build agents that use tools and plan steps.
 
 Connect assistants to apps and data. Read what a server can access before you connect it.
 
+- [fendouai/ViralForge](https://github.com/fendouai/ViralForge) ![stars](https://img.shields.io/github/stars/fendouai/ViralForge?style=flat&label=%E2%98%85) - Local short-video structure analysis and editable VFML project exports through CLI and MCP. (by the author) _(Apache-2.0)_
 - [github/github-mcp-server](https://github.com/github/github-mcp-server) ![stars](https://img.shields.io/github/stars/github/github-mcp-server?style=flat&label=%E2%98%85) - GitHub's official MCP server. _(MIT)_
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) ![stars](https://img.shields.io/github/stars/microsoft/playwright-mcp?style=flat&label=%E2%98%85) - MCP server that lets assistants drive a browser with Playwright. _(Apache-2.0)_
 - [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) ![stars](https://img.shields.io/github/stars/modelcontextprotocol/python-sdk?style=flat&label=%E2%98%85) - Official Python SDK for the Model Context Protocol. _(MIT)_
