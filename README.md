@@ -41,6 +41,7 @@ Assistants you run and own.
 - [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ![stars](https://img.shields.io/github/stars/khoj-ai/khoj?style=flat&label=%E2%98%85) - Self-hostable AI second brain that searches your notes and the web. _(AGPL-3.0)_
 - [mem0ai/mem0](https://github.com/mem0ai/mem0) ![stars](https://img.shields.io/github/stars/mem0ai/mem0?style=flat&label=%E2%98%85) - Memory layer for AI assistants and agents. _(Apache-2.0)_
 - [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) ![stars](https://img.shields.io/github/stars/openinterpreter/openinterpreter?style=flat&label=%E2%98%85) - Natural language interface that runs code on your computer. _(Apache-2.0)_
+- [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) ![stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat&label=%E2%98%85) - Desktop AI workspace for macOS and Windows that coordinates agents for research, documents and presentations; the core is free and model usage can cost extra (by the author). _(MIT)_
 - [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) ![stars](https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=flat&label=%E2%98%85) - Platform for building and running AI agents that automate work. _(check repo)_
 
 ## Chat apps and UIs

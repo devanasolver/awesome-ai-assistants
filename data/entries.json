@@ -462,5 +462,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-16"
+  },
+  {
+    "repo": "Orkas-AI/Orkas",
+    "category": "personal",
+    "description": "Desktop AI workspace for macOS and Windows that coordinates agents for research, documents and presentations; the core is free and model usage can cost extra (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-06",
+    "last_commit": "2026-12-05"
   }
 ]
