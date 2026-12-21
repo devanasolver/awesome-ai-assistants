@@ -462,5 +462,13 @@
     "license": "MIT",
     "verified": "2026-10-18",
     "last_commit": "2026-10-16"
+  },
+  {
+    "repo": "lynote-ai/ai-study-agent",
+    "category": "personal",
+    "description": "Tutor skill with table-driven permissions, source-grounded study planning and scripted behavior checks; own-material generation requires API keys.",
+    "license": "MIT",
+    "verified": "2026-12-21",
+    "last_commit": "2026-12-18"
   }
 ]

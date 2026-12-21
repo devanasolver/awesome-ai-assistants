@@ -39,6 +39,7 @@ Assistants you run and own.
 
 - [home-assistant/core](https://github.com/home-assistant/core) ![stars](https://img.shields.io/github/stars/home-assistant/core?style=flat&label=%E2%98%85) - Open-source home automation that puts local control first. _(Apache-2.0)_
 - [khoj-ai/khoj](https://github.com/khoj-ai/khoj) ![stars](https://img.shields.io/github/stars/khoj-ai/khoj?style=flat&label=%E2%98%85) - Self-hostable AI second brain that searches your notes and the web. _(AGPL-3.0)_
+- [lynote-ai/ai-study-agent](https://github.com/lynote-ai/ai-study-agent) ![stars](https://img.shields.io/github/stars/lynote-ai/ai-study-agent?style=flat&label=%E2%98%85) - Tutor skill with table-driven permissions, source-grounded study planning and scripted behavior checks; own-material generation requires API keys. _(MIT)_
 - [mem0ai/mem0](https://github.com/mem0ai/mem0) ![stars](https://img.shields.io/github/stars/mem0ai/mem0?style=flat&label=%E2%98%85) - Memory layer for AI assistants and agents. _(Apache-2.0)_
 - [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) ![stars](https://img.shields.io/github/stars/openinterpreter/openinterpreter?style=flat&label=%E2%98%85) - Natural language interface that runs code on your computer. _(Apache-2.0)_
 - [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) ![stars](https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=flat&label=%E2%98%85) - Platform for building and running AI agents that automate work. _(check repo)_
