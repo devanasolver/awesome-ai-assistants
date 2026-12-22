@@ -80,6 +80,7 @@ Connect assistants to apps and data. Read what a server can access before you co
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) ![stars](https://img.shields.io/github/stars/modelcontextprotocol/servers?style=flat&label=%E2%98%85) - Reference collection of Model Context Protocol servers. _(check repo)_
 - [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) ![stars](https://img.shields.io/github/stars/modelcontextprotocol/typescript-sdk?style=flat&label=%E2%98%85) - Official TypeScript SDK for the Model Context Protocol. _(check repo)_
 - [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) ![stars](https://img.shields.io/github/stars/PrefectHQ/fastmcp?style=flat&label=%E2%98%85) - Fast, Pythonic way to build MCP servers and clients. _(Apache-2.0)_
+- [useswitchboard/switchboard](https://github.com/useswitchboard/switchboard) ![stars](https://img.shields.io/github/stars/useswitchboard/switchboard?style=flat&label=%E2%98%85) - Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents (by the author). _(AGPL-3.0)_
 
 ## Memory, RAG and knowledge
 
